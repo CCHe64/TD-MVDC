@@ -8,3 +8,4 @@ In industrial production, obtaining the discrete status of equipment from massiv
 
 ## Paper link
 https://ieeexplore.ieee.org/document/10774314
+<img width="1164" height="400" alt="图片" src="https://github.com/user-attachments/assets/088203f8-529f-4376-91c5-a32212a9c9a5" />

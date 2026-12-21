@@ -37,7 +37,7 @@ aeon 1.7.0 provides `aeon.classification.feature_based.TDMVDCClassifier`. Use a 
 
 ## Benchmark results
 
-The figure compares TD-MVDC with feature-based classifiers and 1NN-DTW on UCR datasets.
+The figure compares TD-MVDC with feature-based classifiers and 1NN-DTW on 85 UCR datasets.
 
 ![Critical difference diagram for TD-MVDC and five comparison methods](https://github.com/user-attachments/assets/088203f8-529f-4376-91c5-a32212a9c9a5)
 
